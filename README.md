@@ -26,4 +26,4 @@ I spent 15 years in IT support at LaGuardia Community College: troubleshooting h
 A home **SIEM lab** with detection rules mapped to **MITRE ATT&CK**
 
 ### 📫 Connect
-[Portfolio](https://richrari.github.io) · [LinkedIn](https://www.linkedin.com/in/farradsmith) · [Resume](https://richrari.github.io/assets/Farrad_Smith_Resume.pdf) · Open to **SOC Analyst** and **GRC Analyst** roles in the New York area
+[Portfolio](https://richrari.github.io) · [LinkedIn](https://www.linkedin.com/in/farradsmith) · [Resume](https://richrari.github.io/assets/Farrad_Smith_Resume.pdf) · Open to **SOC Analyst** and **GRC Analyst** roles in **Atlanta** and **New York**
