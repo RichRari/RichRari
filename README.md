@@ -2,7 +2,9 @@
 
 **Aspiring SOC Analyst · CompTIA Security+ · Cybersecurity student at DeVry University**
 
-I spent 10+ years in IT support at LaGuardia Community College: troubleshooting hardware, software and networks, provisioning accounts, running help desk operations, and helping the team respond to a real data breach. Now I build security tools to sharpen the skills a SOC runs on: **monitoring, detection, triage and automation.**
+🌐 **Portfolio: [richrari.github.io](https://richrari.github.io)**
+
+I spent 15 years in IT support at LaGuardia Community College: troubleshooting hardware, software and networks, provisioning accounts, running help desk operations, and helping the team respond to a real data breach. Now I build security tools to sharpen the skills a SOC runs on: **monitoring, detection, triage and automation.**
 
 ### 🛡️ Featured project
 
@@ -15,7 +17,7 @@ I spent 10+ years in IT support at LaGuardia Community College: troubleshooting 
 <a href="https://github.com/RichRari/rari-os"><img src="https://raw.githubusercontent.com/RichRari/rari-os/main/docs/screenshots/hud.png" alt="Rari OS dashboard" width="700"></a>
 
 ### 🔧 Also built
-- **ShiftDeck**: a daily SOC monitoring practice platform for working through analyst-style shifts
+- **[ShiftDeck](https://richrari.github.io/shiftdeck.html)**: a SOC analyst shift simulator for practicing a Tier 1 workday (incident triage, log search, handoffs). [Try it live →](https://richrari.github.io/shiftdeck.html)
 
 ### 🧰 Skills and tools
 `Security Monitoring` `File Integrity Monitoring` `Alert Triage` `Incident Response` `Python` `FastAPI` `SQLite` `Git` `macOS` `ServiceNow` `Help Desk / IT Support` `AI / LLM Integration`
@@ -24,4 +26,4 @@ I spent 10+ years in IT support at LaGuardia Community College: troubleshooting 
 A home **SIEM lab** with detection rules mapped to **MITRE ATT&CK**
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/farradsmith) · Open to **SOC Analyst** and **GRC Analyst** roles in the New York area
+[Portfolio](https://richrari.github.io) · [LinkedIn](https://www.linkedin.com/in/farradsmith) · [Resume](https://richrari.github.io/assets/Farrad_Smith_Resume.pdf) · Open to **SOC Analyst** and **GRC Analyst** roles in the New York area
